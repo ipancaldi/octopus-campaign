@@ -1,0 +1,29 @@
+@import url("./colors_and_type.css");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0");
+
+* { box-sizing: border-box; }
+body { font-family: var(--font-body); }
+
+.mark { width: 28px; height: 28px; display: inline-block; }
+.material-symbols-outlined { font-variation-settings: 'wght' 400; vertical-align: middle; }
+
+/* Generic chip */
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px;
+  font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.chip--magenta { background: rgba(255,109,240,0.14); color: var(--accent-magenta); }
+.chip--green { background: rgba(107,255,220,0.14); color: var(--accent-green); }
+.chip--yellow { background: rgba(254,255,52,0.14); color: var(--accent-yellow); }
+.chip--orange { background: rgba(255,133,89,0.16); color: var(--accent-orange); }
+.chip--purple { background: rgba(130,0,232,0.20); color: #C18CFF; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: var(--font-body); font-weight: 600; font-size: 14px; line-height: 1;
+  padding: 14px 20px; border-radius: 8px; border: 1px solid transparent; cursor: pointer; text-decoration: none; }
+.btn--primary { background: var(--accent-magenta); color: #101828; }
+.btn--ghost { background: transparent; color: var(--gray-200); border-color: var(--border-strong); }
+.btn--light { background: #FFFFFF; color: #101828; }
+
+/* Subtle dotted divider */
+.dotted { background-image: radial-gradient(currentColor 1px, transparent 1px); background-size: 8px 8px; height: 1px; opacity: 0.4; }
